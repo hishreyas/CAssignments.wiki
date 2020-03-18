@@ -1,0 +1,4 @@
+# Welcom to Cassignments Wiki!!
+**Aim**
+*We are aiming to provide the GitHub community by providing c programs covering all the subtopics in C programming 
+our aim is to provide the viewers and community the easiest and understandable content available on the entire internet. 
